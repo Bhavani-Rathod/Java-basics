@@ -1,0 +1,2 @@
+This file is created for testing purpose for class FileWriterClass under "basics" package
+ New lines can be added or appended using append method
